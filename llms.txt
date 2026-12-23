@@ -1,0 +1,45 @@
+# Cais Nove
+
+> Demo project: Cais Nove, a fictional new-build of twelve apartments on the Tagus in Lisbon. Studio to four bedrooms, from €395,000. Pick a home on the façade and book a viewing.
+
+## About
+
+Fictional developer selling twelve new apartments on the Tagus in Lisbon.
+
+- Location: Rua do Cais Novo 9, Lisbon, Lisboa, 1900-000, PT
+- Area served: Lisbon
+- Opening hours: Mo-Sa 10:00-18:00
+- Price range: €€€
+
+## Services and prices
+
+- Studio, 41 m²: Residence 1A, ground-floor studio with a courtyard balcony. — 395,000 EUR
+- Two bedrooms, 80 m²: Residence 3B, river-facing two-bedroom on the third floor. — 805,000 EUR
+- Three bedrooms, 112 m²: Residence 3C, river-facing three-bedroom on the third floor. — 1,085,000 EUR
+- Four-bedroom penthouse, 168 m²: Residence 4C, top-floor penthouse with a 64 m² terrace. — 2,150,000 EUR
+
+## Contact
+
+- Address: Rua do Cais Novo 9, Lisbon, Lisboa, 1900-000, PT
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/cais-nove/): Cais Nove: new apartments on the Tagus, Lisbon
+- [About the project: Cais Nove, Lisbon](https://souwerop-lab.github.io/cais-nove/about.html)
+- [Contact: Cais Nove sales office, Lisbon](https://souwerop-lab.github.io/cais-nove/contact.html)
+- [Location: Cais Nove, Lisbon](https://souwerop-lab.github.io/cais-nove/location.html)
+- [Privacy notice: Cais Nove](https://souwerop-lab.github.io/cais-nove/privacy.html)
+- [Residence 1A: Studio, 41 m², €395,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-1a.html)
+- [Residence 1B: One bedroom, 58 m², €520,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-1b.html)
+- [Residence 1C: Two bedrooms, 84 m², €745,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-1c.html)
+- [Residence 2A: One bedroom, 56 m², €535,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-2a.html)
+- [Residence 2B: Two bedrooms, 79 m², €765,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-2b.html)
+- [Residence 2C: Two bedrooms, 86 m², €790,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-2c.html)
+- [Residence 3A: One bedroom, 57 m², €560,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-3a.html)
+- [Residence 3B: Two bedrooms, 80 m², €805,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-3b.html)
+- [Residence 3C: Three bedrooms, 112 m², €1,085,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-3c.html)
+- [Residence 4A: Two bedrooms, 96 m², €1,060,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-4a.html)
+- [Residence 4B: Three bedrooms, 128 m², €1,420,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-4b.html)
+- [Residence 4C: Four bedrooms, 168 m², €2,150,000 | Cais Nove](https://souwerop-lab.github.io/cais-nove/residence-4c.html)
+- [Residences: Cais Nove, Lisbon](https://souwerop-lab.github.io/cais-nove/residences.html)
+- [Book a viewing: Cais Nove, Lisbon](https://souwerop-lab.github.io/cais-nove/viewing.html)
